@@ -1,0 +1,65 @@
+{
+    "CaptureBehavior": {
+        "checkpoints": [
+            {
+                "steps": 999992,
+                "file_path": "results\\Capture_S1\\CaptureBehavior\\CaptureBehavior-999992.onnx",
+                "reward": -1.717068383237347,
+                "creation_time": 1777686966.982313,
+                "auxillary_file_paths": [
+                    "results\\Capture_S1\\CaptureBehavior\\CaptureBehavior-999992.pt"
+                ]
+            },
+            {
+                "steps": 1307720,
+                "file_path": "results\\Capture_S1\\CaptureBehavior\\CaptureBehavior-1307720.onnx",
+                "reward": -0.4718812027713284,
+                "creation_time": 1777687978.5592778,
+                "auxillary_file_paths": [
+                    "results\\Capture_S1\\CaptureBehavior\\CaptureBehavior-1307720.pt"
+                ]
+            },
+            {
+                "steps": 1499924,
+                "file_path": "results\\Capture_S1\\CaptureBehavior\\CaptureBehavior-1499924.onnx",
+                "reward": 4.383162885904312,
+                "creation_time": 1777689451.2703378,
+                "auxillary_file_paths": [
+                    "results\\Capture_S1\\CaptureBehavior\\CaptureBehavior-1499924.pt"
+                ]
+            },
+            {
+                "steps": 1514660,
+                "file_path": "results\\Capture_S1\\CaptureBehavior\\CaptureBehavior-1514660.onnx",
+                "reward": null,
+                "creation_time": 1777689494.0374534,
+                "auxillary_file_paths": [
+                    "results\\Capture_S1\\CaptureBehavior\\CaptureBehavior-1514660.pt"
+                ]
+            },
+            {
+                "steps": 1633596,
+                "file_path": "results\\Capture_S1\\CaptureBehavior\\CaptureBehavior-1633596.onnx",
+                "reward": 3.5479909777641296,
+                "creation_time": 1777689990.5610929,
+                "auxillary_file_paths": [
+                    "results\\Capture_S1\\CaptureBehavior\\CaptureBehavior-1633596.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1633596,
+            "file_path": "results\\Capture_S1\\CaptureBehavior.onnx",
+            "reward": 3.5479909777641296,
+            "creation_time": 1777689990.5610929,
+            "auxillary_file_paths": [
+                "results\\Capture_S1\\CaptureBehavior\\CaptureBehavior-1633596.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.11.0+cpu"
+    }
+}
